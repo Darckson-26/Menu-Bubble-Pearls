@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Choice Cycle - Page 2 Counters</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <main class="container">
+      <h1>Page 2: Final options with counter</h1>
+      <p>Set counts for each option (natural numbers only) and press <strong>Add</strong>.</p>
+
+      <section class="counter-list" id="final-counter-list">
+        <article class="counter-item" data-option="1">
+          <span class="counter-label">Option 1</span>
+          <div class="counter-controls">
+            <button class="counter-btn minus" type="button" data-action="decrease">-</button>
+            <span class="counter-value" data-counter-value>0</span>
+            <button class="counter-btn plus" type="button" data-action="increase">+</button>
+          </div>
+        </article>
+
+        <article class="counter-item" data-option="2">
+          <span class="counter-label">Option 2</span>
+          <div class="counter-controls">
+            <button class="counter-btn minus" type="button" data-action="decrease">-</button>
+            <span class="counter-value" data-counter-value>0</span>
+            <button class="counter-btn plus" type="button" data-action="increase">+</button>
+          </div>
+        </article>
+
+        <article class="counter-item" data-option="3">
+          <span class="counter-label">Option 3</span>
+          <div class="counter-controls">
+            <button class="counter-btn minus" type="button" data-action="decrease">-</button>
+            <span class="counter-value" data-counter-value>0</span>
+            <button class="counter-btn plus" type="button" data-action="increase">+</button>
+          </div>
+        </article>
+      </section>
+
+      <div class="actions">
+        <button id="add-selection-btn" class="add-btn" type="button">Add</button>
+        <button class="repeat-btn" type="button">Repeat the cycle</button>
+        <button class="go-index-btn" type="button">Go to index</button>
+        <button class="back-btn" type="button">Back</button>
+      </div>
+    </main>
+
+    <aside class="saved-panel">
+      <h2>Pending to send</h2>
+      <ul id="pending-selections-list"></ul>
+    </aside>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

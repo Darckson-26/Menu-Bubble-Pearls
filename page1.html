@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Choice Cycle - Branch Page 1</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <main class="container">
+      <h1>Branch Page 1: Choose your route</h1>
+      <p>This page branches the flow into different next pages.</p>
+
+      <section class="image-grid">
+        <a class="image-card" data-step="1" data-option="1" href="page2.html">
+          <img src="https://picsum.photos/seed/branch1a/400/250" alt="Branch option one" />
+          <span>Go to Step 2</span>
+        </a>
+        <a class="image-card" data-step="1" data-option="2" href="page3.html">
+          <img src="https://picsum.photos/seed/branch1b/400/250" alt="Branch option two" />
+          <span>Go to Final Counters</span>
+        </a>
+        <a class="image-card" data-step="1" data-option="3" href="index.html">
+          <img src="https://picsum.photos/seed/branch1c/400/250" alt="Branch option three" />
+          <span>Return to Start</span>
+        </a>
+      </section>
+
+      <div class="actions">
+        <button class="repeat-btn" type="button">Repeat the cycle</button>
+        <button class="go-index-btn" type="button">Go to index</button>
+        <button class="back-btn" type="button">Back</button>
+      </div>
+    </main>
+
+    <aside class="saved-panel">
+      <h2>Pending to send</h2>
+      <ul id="pending-selections-list"></ul>
+    </aside>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
